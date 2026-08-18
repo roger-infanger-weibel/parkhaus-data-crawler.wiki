@@ -12,7 +12,7 @@ conn.close()
 "
 ```
 
-```
+```text
 ('bernparkhausbahnhof', 'Bern Parkhaus Bahnhof')
 ('bernparkhauscasino', 'Bern Parkhaus Casino')
 ('bernparkhausmetro', 'Bern Parkhaus Metro')
@@ -65,4 +65,9 @@ for r in cursor.fetchall():
     print(r)
 conn.close()
 "
+```
+
+```text
+('Pensioniertentag Coop Ostschweiz', 'OLMA Messen', 'stgallen', datetime.datetime(2026, 8, 19, 9, 0), 'messe')
+('Öffentliche Führung', 'Tonhalle', 'zurich', datetime.datetime(2026, 8, 19, 14, 0), 'klassik')
 ```
